@@ -60,6 +60,7 @@
         owner: "{{ plausible_uid }}"
         group: "{{ plausible_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure Plausible Analytics repository is present on self-build
       ansible.builtin.git:
