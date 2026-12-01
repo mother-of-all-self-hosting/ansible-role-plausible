@@ -17,6 +17,8 @@ plausible_base_path: "/{{ plausible_identifier }}"
 # renovate: datasource=docker depName=ghcr.io/plausible/community-edition versioning=semver
 plausible_version: v3.2.2
 
+plausible_architecture: amd64
+
 plausible_uid: ""
 plausible_gid: ""
 
